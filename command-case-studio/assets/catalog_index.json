@@ -1,0 +1,41 @@
+{
+  "version": "v4",
+  "cases": [
+    {
+      "case_id": "case_flood_01",
+      "title": "Brahmaputra Floodplain Evacuation",
+      "domain": "Disaster Logistics & Hydro-Conservation",
+      "tier": "Tier-3 Hard"
+    },
+    {
+      "case_id": "case_deep_bore_01",
+      "title": "Operation Deep Bore",
+      "domain": "Subterranean Geothermal Drilling & Thermal Conservation",
+      "tier": "Tier-3 Hard"
+    },
+    {
+      "case_id": "case_shackleton_01",
+      "title": "Shackleton Umbra",
+      "domain": "Polar Station Thermal Decay & Microgrid Conservation",
+      "tier": "Tier-3 Hard"
+    },
+    {
+      "case_id": "case_decay_heat_01",
+      "title": "Decay Heat",
+      "domain": "Spent-Fuel Pool Cooling & Thermal Hydraulics",
+      "tier": "Tier-3 Hard"
+    },
+    {
+      "case_id": "case_cold_ring_01",
+      "title": "Cold Ring",
+      "domain": "Cryogenic Pipeline & LNG Boil-Off Conservation",
+      "tier": "Tier-3 Hard"
+    },
+    {
+      "case_id": "case_broken_moraine_01",
+      "title": "Broken Moraine",
+      "domain": "Glacial Lake Outburst Siphoning & Alpine Logistics",
+      "tier": "Tier-3 Hard"
+    }
+  ]
+}
